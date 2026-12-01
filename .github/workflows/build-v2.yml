@@ -20,7 +20,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Unpack Version 2
-        run: unzip -q Blue_Water_Touch_2_Project.zip -d v2
+        run: run: unzip -q Blue_Water_Touch_2_Project_FIXED.zip -d v2
 
       - name: Build APK
         run: |
